@@ -1,0 +1,8 @@
+2026-03-06 13:53:16,326 | INFO | automation | Starting login test
+2026-03-06 13:53:16,545 | INFO | automation | Entering username
+2026-03-06 13:53:17,323 | INFO | automation | Entering password
+2026-03-06 13:53:17,831 | INFO | automation | Clicking login button
+2026-03-06 13:53:22,331 | INFO | automation | Login successful
+2026-03-06 13:53:40,189 | INFO | automation | Entering username
+2026-03-06 13:53:40,302 | INFO | automation | Entering password
+2026-03-06 13:53:40,421 | INFO | automation | Clicking login button

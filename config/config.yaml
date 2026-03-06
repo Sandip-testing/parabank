@@ -1,0 +1,3 @@
+browser : chrome
+base_url : https:parabank.parasoft.com
+timeout : 10

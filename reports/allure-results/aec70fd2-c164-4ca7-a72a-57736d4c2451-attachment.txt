@@ -1,0 +1,5 @@
+[32mINFO    [0m root:test_login.py:18 Starting login test
+[32mINFO    [0m root:login_page.py:32 Entering username
+[32mINFO    [0m root:login_page.py:35 Entering password
+[32mINFO    [0m root:login_page.py:38 Clicking login button
+[32mINFO    [0m root:test_login.py:23 Login successful
